@@ -15,3 +15,13 @@ lib/lib.postgresql-pgjdbc/				git@github.com:myx-distro-libs/lib.postgresql-pgjd
 lib/lib.db4objects-db4o/				git@github.com:myx-distro-libs/lib.db4objects-db4o.git
 lib/lib.famfamfam-silk/					git@github.com:myx-distro-libs/lib.famfamfam-silk.git
 lib/lib.jfree-jfreechart/				git@github.com:myx-distro-libs/lib.jfree-jfreechart.git
+
+# required others: sources the packages here declare in Requires:
+ae3/ae3.api/	git@github.com:A-E-3/ae3.api.git
+ae3/ae3.sdk/	git@github.com:A-E-3/ae3.sdk.git
+
+# required others: the myx build tooling the imported mdci package needs
+myx/clean-java.crypto/	git@github.com:myx/clean-java.crypto.git
+myx/clean-java.e5/	git@github.com:myx/clean-java.e5.git
+myx/clean-java.io/	git@github.com:myx/clean-java.io.git
+myx/clean-java.util/	git@github.com:myx/clean-java.util.git
